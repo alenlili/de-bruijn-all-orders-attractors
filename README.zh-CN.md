@@ -2,6 +2,23 @@
 
 [English proof and reproduction instructions](README.md)
 
+## 三种构造与切点条件
+
+| 结论 | 从仓库根目录进入 | 在该目录复验 |
+|---|---|---|
+| **任意阶** · 对任意 q, k ≥ 1，同时选取循环词和一个合适的切点。 | [根目录](https://github.com/alenlili/de-bruijn-all-orders-attractors) | `python -B -m unittest -v` · [完整 Lean 证明](COMPOSITE.md) |
+| **[四阶](order-four/README.zh-CN.md)** · q ≥ 3 时，构造出的同一条循环词在任意切点都能用等距标记达到最小值。 | `cd order-four` | `python -B all_cuts.py` · [Lean 证明](order-four/FORMAL.md) |
+| **[六阶](order-six/README.zh-CN.md)** · q ≥ 3 时，在唯一的 `000000` 之前切开。 | `cd order-six` | `python -B verify.py q3.txt q4.txt q5.txt` · [Lean 证明](order-six/FORMAL.md) |
+
+六阶的[三元样例](order-six/q3.txt)左移 29 位后，同一套等距标记漏掉了 `22021`。这个反例只排除了该切点的这套标记，其他标记仍可能最优。四阶和六阶的脚本复验有限样例，各自的 Lean 文件证明表中的一般结论。
+
+子项目文档中的“仓库根目录”指各自的子目录。下文的命令都从本仓库根目录执行。原始版本分别为
+
+- [`order-four/`](order-four/) ← `alenlili/de-bruijn-order-four-attractors` @ `64d71215f3aaa377992d953e51f28a934c0850f7`
+- [`order-six/`](order-six/) ← `alenlili/de-bruijn-order-six-attractors` @ `2b32f75733590bbeee8f4413789dad8079d8d654`
+
+## 任意阶存在性
+
 **定理**　设 $`k\ge1`$ 为整数，$`\Sigma`$ 为非空有限字母表，$`q=|\Sigma|`$，$`N=q^k`$。存在一条 $`k`$ 阶循环 de Bruijn 词及其一个切点，使得从切点读一圈并按循环读法再补开头 $`k-1`$ 字得到的线性词 $`T`$ 上，
 
 ```math
@@ -242,5 +259,5 @@ q^m\equiv q-2\pmod k,\qquad (q^m)^2\equiv-1\pmod k.
 `Tree.link` 确定共用顶点，`bridge` 逐份改列，`walk` 在父步之前先走各子闭路。`core` 只记录标在零上的边及其偏移。第 6 节保证 `complete` 不产生新的这类记录。`tokens` 最后单独输出全零自环。
 
 * [Whittington 定理 29](https://arxiv.org/pdf/2407.15599#page=17)证明素数阶，使用左补最小字母的办法。[Mantaci 等命题 41](https://pages.di.unipi.it/rosone/Papers/MRRRS_TCS2021.pdf#page=25)给出线性 de Bruijn 词的一般界。[旋转类连接树](https://arxiv.org/pdf/2308.12405#page=5)是已有的构造方法。
-* 已有的[四阶构造](https://github.com/alenlili/de-bruijn-order-four-attractors/tree/51e1f05d2896bdbee6525838331ba2494a0557c7)在所选循环的每个切点都成立，[六阶构造](https://github.com/alenlili/de-bruijn-order-six-attractors/tree/9c05438e53bfa78c2b429e1699419acf11f91236)给出指定切点，二者均处理 $`q\ge3`$。本构造不依赖固定阶数的模板。
+* 已有的[四阶构造](order-four/README.zh-CN.md)（原提交 `51e1f05d2896bdbee6525838331ba2494a0557c7`）在所选循环的每个切点都成立，[六阶构造](order-six/README.zh-CN.md)（原提交 `9c05438e53bfa78c2b429e1699419acf11f91236`）给出指定切点，二者均处理 $`q\ge3`$。本构造不依赖固定阶数的模板。
 * SCOPE2026 已有[二元四阶](https://github.com/SCOPE-Science/SCOPE2026/blob/213b68b61c092f4355816dd0f2f5120641e70332/2026/10/13/complete-attractor-rank-profile-of-binary-order-four-de-bruijn-u--b89f933847cc/RESULT.md)、[二元五阶](https://github.com/SCOPE-Science/SCOPE2026/blob/213b68b61c092f4355816dd0f2f5120641e70332/2026/10/12/every-binary-order-five-de-bruijn-unfolding-has-an-optimal-seven--2b87c9462895/RESULT.md)及[三元三阶](https://github.com/SCOPE-Science/SCOPE2026/blob/213b68b61c092f4355816dd0f2f5120641e70332/2026/10/13/exact-attractor-dichotomy-for-ternary-order-three-de-bruijn-unfo--4d487f87bd40/RESULT.md)的研究。三元三阶分类还包含任何切点都不能用九个标记的固定循环。[负例测试](test_verify.py)用另行枚举得到的循环核查全部 27 个切点。此时九个标记必须各自命中三个窗口，所覆盖的起点又不得重叠，因此从最左侧开始依次强制出等距标法。一个循环的全部切点均失败与本题的存在性结论相容。

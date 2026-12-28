@@ -2,6 +2,23 @@
 
 [完整中文证明和复验说明](README.zh-CN.md)
 
+## Which cuts work?
+
+| Result | Start at the [repository root](https://github.com/alenlili/de-bruijn-all-orders-attractors) | Check in that directory |
+|---|---|---|
+| **All orders** · For every q, k ≥ 1, choose a cycle and a suitable cut together. | Stay at the root | `python -B -m unittest -v` · [Complete Lean proof](COMPOSITE.md) |
+| **[Order four](order-four/README.md)** · For q ≥ 3, the same cycle works at every cut with equally spaced marks. | `cd order-four` | `python -B all_cuts.py` · [Lean proof](order-four/FORMAL.md) |
+| **[Order six](order-six/README.md)** · For q ≥ 3, cut immediately before the unique window `000000`. | `cd order-six` | `python -B verify.py q3.txt q4.txt q5.txt` · [Lean proof](order-six/FORMAL.md) |
+
+Rotate the [ternary order-six cycle](order-six/q3.txt) left by 29 symbols and the same grid misses `22021`. This rules out that grid at that cut. Other markings might still be optimal there. The order-four and order-six scripts check finite examples. The corresponding Lean files prove the general statements in the table.
+
+In each subproject, “repository root” means that subdirectory. Run the commands below from the top level of this repository. The original snapshots are
+
+- [`order-four/`](order-four/) ← `alenlili/de-bruijn-order-four-attractors` @ `64d71215f3aaa377992d953e51f28a934c0850f7`
+- [`order-six/`](order-six/) ← `alenlili/de-bruijn-order-six-attractors` @ `2b32f75733590bbeee8f4413789dad8079d8d654`
+
+## Existence at every order
+
 **Theorem.** For every integer $`k\ge 1`$ and every nonempty finite alphabet $`\Sigma`$ of size $`q`$, there is a cyclic de Bruijn word of order $`k`$ and a cut with the following property. Read one turn of length $`N=q^k`$ and continue cyclically for $`k-1`$ more symbols to obtain a linear word $`T`$. Mark the following **one-based** positions, including positions in the repeated tail.
 
 ```math
@@ -236,5 +253,5 @@ The enumerator `lyndon` uses the standard prenecklace recursion. Here is a short
 `Tree.link` fixes the common vertex, `bridge` changes one column, and `walk` visits the children before their parent step. `core` records offsets only for edges marked on zero. `complete` needs no new zero entries by §6. The zero loop is emitted separately by `tokens`.
 
 * [Whittington, Theorem 29](https://arxiv.org/pdf/2407.15599#page=17) proves the prime-order case and uses left padding by the least symbol. [Mantaci et al., Proposition 41](https://pages.di.unipi.it/rosone/Papers/MRRRS_TCS2021.pdf#page=25) give bounds on linear de Bruijn words. [Cycle joining via rotation classes](https://arxiv.org/pdf/2308.12405#page=5) is an established method.
-* The earlier [order-four construction](https://github.com/alenlili/de-bruijn-order-four-attractors/tree/51e1f05d2896bdbee6525838331ba2494a0557c7) works at every cut of its chosen cycle for $`q\ge3`$. The [order-six construction](https://github.com/alenlili/de-bruijn-order-six-attractors/tree/9c05438e53bfa78c2b429e1699419acf11f91236) works at a specified cut for $`q\ge3`$. The present construction uses no fixed-order templates.
+* The earlier [order-four construction](order-four/README.md) (original commit `51e1f05d2896bdbee6525838331ba2494a0557c7`) works at every cut of its chosen cycle for $`q\ge3`$. The [order-six construction](order-six/README.md) (original commit `9c05438e53bfa78c2b429e1699419acf11f91236`) works at a specified cut for $`q\ge3`$. The present construction uses no fixed-order templates.
 * SCOPE2026 covers [binary order four](https://github.com/SCOPE-Science/SCOPE2026/blob/213b68b61c092f4355816dd0f2f5120641e70332/2026/10/13/complete-attractor-rank-profile-of-binary-order-four-de-bruijn-u--b89f933847cc/RESULT.md), [binary order five](https://github.com/SCOPE-Science/SCOPE2026/blob/213b68b61c092f4355816dd0f2f5120641e70332/2026/10/12/every-binary-order-five-de-bruijn-unfolding-has-an-optimal-seven--2b87c9462895/RESULT.md) and [ternary order three](https://github.com/SCOPE-Science/SCOPE2026/blob/213b68b61c092f4355816dd0f2f5120641e70332/2026/10/13/exact-attractor-dichotomy-for-ternary-order-three-de-bruijn-unfo--4d487f87bd40/RESULT.md). The last classification includes cycles with no nine-mark cut. The [negative test](test_verify.py) uses a separately enumerated example. On 27 distinct triples, nine marks must each hit three windows with no overlap in the sets of starts, forcing the grid successively from the left. The test checks all 27 cuts of that single cycle.
