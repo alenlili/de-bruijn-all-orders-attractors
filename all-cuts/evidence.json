@@ -1,0 +1,204 @@
+{
+  "small": [
+    {
+      "word": "0000100110101111",
+      "q": 2,
+      "k": 4,
+      "counts": [
+        16,
+        16,
+        16
+      ],
+      "phase_totals": [
+        16
+      ],
+      "total_lifts": 16,
+      "circular_min": 4,
+      "circular_minimizers": 4,
+      "seam_union": 16
+    },
+    {
+      "word": "0000100111101011",
+      "q": 2,
+      "k": 4,
+      "counts": [
+        12,
+        12,
+        12
+      ],
+      "phase_totals": [
+        12
+      ],
+      "total_lifts": 12,
+      "circular_min": 4,
+      "circular_minimizers": 3,
+      "seam_union": 12
+    },
+    {
+      "word": "00000100011001010011111010110111",
+      "q": 2,
+      "k": 5,
+      "counts": [
+        16,
+        32,
+        32
+      ],
+      "phase_totals": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "total_lifts": 2420,
+      "circular_min": 7,
+      "circular_minimizers": 242,
+      "seam_union": 32
+    },
+    {
+      "word": "00000100011001010011101011011111",
+      "q": 2,
+      "k": 5,
+      "counts": [
+        16,
+        31,
+        32
+      ],
+      "phase_totals": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "total_lifts": 2360,
+      "circular_min": 7,
+      "circular_minimizers": 236,
+      "seam_union": 32
+    },
+    {
+      "word": "000222021221012010011121102",
+      "q": 3,
+      "k": 3,
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "phase_totals": [
+        0
+      ],
+      "total_lifts": 5421,
+      "circular_min": 10,
+      "circular_minimizers": 417,
+      "seam_union": 27
+    }
+  ],
+  "layers": [
+    {
+      "q": 5,
+      "k": 3,
+      "sha256": "636d2624d3ce7c5cc2f92fcbeebc5c8c58744ddf893f65595fb1cc4ee803e074",
+      "base": 1,
+      "gcd": 1,
+      "initial_cycles": 3,
+      "swaps": 2,
+      "core_length": 75
+    },
+    {
+      "q": 7,
+      "k": 4,
+      "sha256": "41a33819417d05e29ea18d28c81a462d315a7f34a8f913f10443be930b143de9",
+      "base": 0,
+      "gcd": 1,
+      "initial_cycles": 17,
+      "swaps": 16,
+      "core_length": 1372
+    },
+    {
+      "q": 7,
+      "k": 5,
+      "sha256": "89ce74153ff6af47c1941fd15867dcc64bd8c734605bc28cddbc13503f5f6c86",
+      "base": 1,
+      "gcd": 1,
+      "initial_cycles": 88,
+      "swaps": 87,
+      "core_length": 12005
+    },
+    {
+      "q": 10,
+      "k": 6,
+      "sha256": "dd1a3d302910d4afcc2bb282b4a38d733a57f6e932a6dac0ca096c7ca595875e",
+      "base": 1,
+      "gcd": 2,
+      "initial_cycles": 4000,
+      "swaps": 3999,
+      "core_length": 600000
+    }
+  ],
+  "packing": [
+    {
+      "q": 2,
+      "k": 16,
+      "sha256": "036d9a6c14e718edb4e94948814acfe2315b7689c905ac739312caf4658876c3",
+      "segments": 3,
+      "min_protected": 32,
+      "lower": 1,
+      "upper": 1974,
+      "upper_h": 12,
+      "spans": [
+        [
+          0,
+          784
+        ],
+        [
+          18734,
+          19518
+        ],
+        [
+          1712,
+          2496
+        ]
+      ]
+    },
+    {
+      "q": 12,
+      "k": 3,
+      "sha256": "da423638c829c01c7e11cf5a99f02a52dc4af0c2bb2a53e2832b98e7c7a67e8c",
+      "segments": 7,
+      "min_protected": 3,
+      "lower": 3,
+      "upper": 48,
+      "upper_h": 3
+    },
+    {
+      "q": 12,
+      "k": 4,
+      "sha256": "82f57b9fbd25f5aa2d3c5fefe67b75f75b6241c88afb414b836520c79ce82f82",
+      "segments": 36,
+      "min_protected": 4,
+      "lower": 9,
+      "upper": 432,
+      "upper_h": 4
+    },
+    {
+      "q": 17,
+      "k": 3,
+      "sha256": "8f18585a62b11edb6b63763a1f010734fc1d3da5df9d93baa2d2c820b62b8335",
+      "segments": 16,
+      "min_protected": 3,
+      "lower": 5,
+      "upper": 96,
+      "upper_h": 3
+    }
+  ],
+  "local": {
+    "q": 2,
+    "k": 64,
+    "h": 19,
+    "d": 44,
+    "edges": 24704,
+    "fragments": 19584,
+    "gap_tags": 384,
+    "k175_guaranteed_segments": 42110633279033514219041913888210955,
+    "k175_lower": 240632190165905795537382365075491
+  }
+}
