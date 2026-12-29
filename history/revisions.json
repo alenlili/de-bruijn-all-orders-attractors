@@ -1,0 +1,201 @@
+[
+  {
+    "source": "order-four",
+    "sha": "51e1f05d2896bdbee6525838331ba2494a0557c7",
+    "tree": "4337794eec9a4071cbe7011c24bea0fa9ad538eb",
+    "author_date": "2026-12-26T21:56:43+08:00",
+    "committer_date": "2026-12-26T21:56:43+08:00",
+    "subject": "Prove optimal attractors at every cut of an order-four de Bruijn cycle",
+    "anonymous_clone_by": "2026-12-26T13:57:20Z",
+    "changes": {
+      "README.md": "snapshot/order-four/README.md",
+      "README.zh-CN.md": "snapshot/order-four/README.zh-CN.md",
+      "all_cuts.py": "snapshot/order-four/all_cuts.py",
+      "construct.py": "snapshot/order-four/construct.py",
+      "q3.json": "snapshot/order-four/q3.json",
+      "q4.json": "snapshot/order-four/q4.json",
+      "q5.json": "snapshot/order-four/q5.json",
+      "verify.py": "snapshot/order-four/verify.py"
+    }
+  },
+  {
+    "source": "order-six",
+    "sha": "9c05438e53bfa78c2b429e1699419acf11f91236",
+    "tree": "8e9a5899e5767279344eb3fa767db14c415a9b02",
+    "author_date": "2026-12-27T01:26:13+08:00",
+    "committer_date": "2026-12-27T01:26:13+08:00",
+    "subject": "Construct an order-six de Bruijn cycle with simultaneous minimum attractors",
+    "anonymous_clone_by": "2026-12-26T17:26:47Z",
+    "changes": {
+      "README.md": "variants/order-six/README.md",
+      "README.zh-CN.md": "variants/order-six/README.zh-CN.md",
+      "check_tours.py": "snapshot/order-six/check_tours.py",
+      "construct.py": "snapshot/order-six/construct.py",
+      "q3.txt": "snapshot/order-six/q3.txt",
+      "q4.txt": "snapshot/order-six/q4.txt",
+      "q5.txt": "snapshot/order-six/q5.txt",
+      "rebuild.py": "snapshot/order-six/rebuild.py",
+      "tours.txt": "snapshot/order-six/tours.txt",
+      "verify.py": "snapshot/order-six/verify.py"
+    }
+  },
+  {
+    "source": "all-orders",
+    "sha": "8a029402cc0e8f25829c12731d80c7ef2a5adbb5",
+    "tree": "d8cfef7e08b6c03e91b5d55808a796bc4c3a3bf3",
+    "author_date": "2026-12-27T09:41:52+08:00",
+    "committer_date": "2026-12-27T09:41:52+08:00",
+    "subject": "Construct minimum string attractors on de Bruijn cycles of every order",
+    "activity": {
+      "id": 56876659651,
+      "activity_type": "branch_creation",
+      "before": "0000000000000000000000000000000000000000",
+      "timestamp": "2026-12-27T01:41:55Z"
+    },
+    "changes": {
+      "Attractors.lean": "snapshot/Attractors.lean",
+      "README.md": "variants/all-orders/README.md",
+      "README.zh-CN.md": "variants/all-orders/README.zh-CN.md",
+      "check_phases.py": "snapshot/check_phases.py",
+      "construct.py": "snapshot/construct.py",
+      "test_construction.py": "snapshot/test_construction.py",
+      "test_phases.py": "snapshot/test_phases.py",
+      "test_verify.py": "snapshot/test_verify.py",
+      "verify.py": "snapshot/verify.py"
+    }
+  },
+  {
+    "source": "order-four",
+    "sha": "64d71215f3aaa377992d953e51f28a934c0850f7",
+    "tree": "e694b657e4c47ae9a864b528791cb9351a8c196e",
+    "author_date": "2026-12-27T09:50:25+08:00",
+    "committer_date": "2026-12-27T09:50:25+08:00",
+    "subject": "Prove order-four attractor optimality at every cut",
+    "anonymous_clone_by": "2026-12-27T01:51:07Z",
+    "changes": {
+      "FORMAL.md": "snapshot/order-four/FORMAL.md",
+      "OrderFour.lean": "snapshot/order-four/OrderFour.lean"
+    }
+  },
+  {
+    "source": "order-six",
+    "sha": "2b32f75733590bbeee8f4413789dad8079d8d654",
+    "tree": "29106cb10ef3c57cc3078820c8959f28a853b3f3",
+    "author_date": "2026-12-27T09:52:23+08:00",
+    "committer_date": "2026-12-27T09:52:23+08:00",
+    "subject": "Prove order-six optimality at the six-zero cut",
+    "anonymous_clone_by": "2026-12-27T01:52:38Z",
+    "changes": {
+      "FORMAL.md": "snapshot/order-six/FORMAL.md",
+      "OrderSix.lean": "snapshot/order-six/OrderSix.lean"
+    }
+  },
+  {
+    "source": "all-orders",
+    "sha": "8bab3bfcea037294c932e409c82dd6c2383a0b3e",
+    "tree": "f2d193f69d294894a11129c2913f24699f1da4f4",
+    "author_date": "2026-12-27T11:08:07+08:00",
+    "committer_date": "2026-12-27T11:08:07+08:00",
+    "subject": "Prove optimal attractors at prime orders in Lean",
+    "activity": {
+      "id": 56886158813,
+      "activity_type": "push",
+      "before": "8a029402cc0e8f25829c12731d80c7ef2a5adbb5",
+      "timestamp": "2026-12-27T03:08:08Z"
+    },
+    "changes": {
+      "FORMAL.md": "snapshot/FORMAL.md",
+      "RotationTours.lean": "snapshot/RotationTours.lean"
+    }
+  },
+  {
+    "source": "all-orders",
+    "sha": "9120cfa472847ef77ef361a7091b2e71dd0c1972",
+    "tree": "aa3b4ed0d6e96a2ca4ea752206880b4e4edd921f",
+    "author_date": "2026-12-27T11:57:42+08:00",
+    "committer_date": "2026-12-27T11:57:42+08:00",
+    "subject": "Prove optimal de Bruijn attractors at every order in Lean",
+    "activity": {
+      "id": 56891533946,
+      "activity_type": "push",
+      "before": "8bab3bfcea037294c932e409c82dd6c2383a0b3e",
+      "timestamp": "2026-12-27T03:57:43Z"
+    },
+    "changes": {
+      "COMPOSITE.md": "snapshot/COMPOSITE.md",
+      "CompositeTours.lean": "snapshot/CompositeTours.lean"
+    }
+  },
+  {
+    "source": "all-orders",
+    "sha": "d530784403102ea459e6348e9583e2aae5692b5a",
+    "tree": "66c4e4b9f1aa7dda5364af2934c92683fd45a215",
+    "author_date": "2026-12-28T21:05:13+08:00",
+    "committer_date": "2026-12-28T21:05:13+08:00",
+    "subject": "Add the order-four construction and proof for every cut",
+    "activity": {
+      "id": 57141152563,
+      "activity_type": "push",
+      "before": "9120cfa472847ef77ef361a7091b2e71dd0c1972",
+      "timestamp": "2026-12-28T13:05:17Z"
+    },
+    "changes": {
+      "order-four/FORMAL.md": "snapshot/order-four/FORMAL.md",
+      "order-four/OrderFour.lean": "snapshot/order-four/OrderFour.lean",
+      "order-four/README.md": "snapshot/order-four/README.md",
+      "order-four/README.zh-CN.md": "snapshot/order-four/README.zh-CN.md",
+      "order-four/all_cuts.py": "snapshot/order-four/all_cuts.py",
+      "order-four/construct.py": "snapshot/order-four/construct.py",
+      "order-four/q3.json": "snapshot/order-four/q3.json",
+      "order-four/q4.json": "snapshot/order-four/q4.json",
+      "order-four/q5.json": "snapshot/order-four/q5.json",
+      "order-four/verify.py": "snapshot/order-four/verify.py"
+    }
+  },
+  {
+    "source": "all-orders",
+    "sha": "a1ccd12ebc9addc92a561007bc0716134211d194",
+    "tree": "76a834eb050e95f2d9e3c804e1efe736d128aad6",
+    "author_date": "2026-12-28T21:06:18+08:00",
+    "committer_date": "2026-12-28T21:06:18+08:00",
+    "subject": "Add the order-six proof and rotation example",
+    "activity": {
+      "id": 57141330241,
+      "activity_type": "push",
+      "before": "d530784403102ea459e6348e9583e2aae5692b5a",
+      "timestamp": "2026-12-28T13:06:23Z"
+    },
+    "changes": {
+      "order-six/FORMAL.md": "snapshot/order-six/FORMAL.md",
+      "order-six/OrderSix.lean": "snapshot/order-six/OrderSix.lean",
+      "order-six/README.md": "snapshot/order-six/README.md",
+      "order-six/README.zh-CN.md": "snapshot/order-six/README.zh-CN.md",
+      "order-six/check_tours.py": "snapshot/order-six/check_tours.py",
+      "order-six/construct.py": "snapshot/order-six/construct.py",
+      "order-six/q3.txt": "snapshot/order-six/q3.txt",
+      "order-six/q4.txt": "snapshot/order-six/q4.txt",
+      "order-six/q5.txt": "snapshot/order-six/q5.txt",
+      "order-six/rebuild.py": "snapshot/order-six/rebuild.py",
+      "order-six/tours.txt": "snapshot/order-six/tours.txt",
+      "order-six/verify.py": "snapshot/order-six/verify.py"
+    }
+  },
+  {
+    "source": "all-orders",
+    "sha": "401f949a4b328a4fcaf2b0cd2a6710e4c1a2ce9f",
+    "tree": "b15d3a1ab66f8db2cc587805a2c3d979fb43dd68",
+    "author_date": "2026-12-28T21:06:48+08:00",
+    "committer_date": "2026-12-28T21:06:48+08:00",
+    "subject": "Explain the cut conditions for each construction",
+    "activity": {
+      "id": 57141397883,
+      "activity_type": "push",
+      "before": "a1ccd12ebc9addc92a561007bc0716134211d194",
+      "timestamp": "2026-12-28T13:06:49Z"
+    },
+    "changes": {
+      "README.md": "snapshot/README.md",
+      "README.zh-CN.md": "snapshot/README.zh-CN.md"
+    }
+  }
+]

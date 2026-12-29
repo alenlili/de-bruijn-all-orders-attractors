@@ -1,0 +1,6 @@
+* text=auto eol=lf
+history/*.bundle binary
+# Immutable Git blobs. Older sources mix CRLF with LF and have final empty lines.
+history/snapshot/** -text !eol whitespace=cr-at-eol
+history/snapshot/*.py -text !eol whitespace=-blank-at-eof
+history/variants/** -text !eol
