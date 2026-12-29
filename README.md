@@ -2,6 +2,12 @@
 
 [Paper](paper.md) · [中文导读](README.zh-CN.md) · [中文论文](paper.zh-CN.md) · [Lean proof map](lean/README.md) · [Public history](history/README.md)
 
+## Fixed alphabet, worst cycle and best cut
+
+[English paper](fixed-alphabet-gap/paper.md) · [中文论文](fixed-alphabet-gap/paper.zh-CN.md) · [Reproduction guide](fixed-alphabet-gap/README.md) · [Finite checks](fixed-alphabet-gap/verification/check.py)
+
+**Preprint v1 · 2026-12-29.** For each fixed alphabet size $`q\ge2`$, the worst cycle of order $`k`$ requires $`\Theta_q(q^k/k^2)`$ extra marks beyond $`\lceil q^k/k\rceil`$ even at its best cut, as $`k\to\infty`$. The upper bound holds at every cut of every cycle. For each sufficiently large order, one cycle forces the lower bound at all cuts, even if only lengths $`k-1`$ and $`k`$ have to be hit. This preprint has not undergone external peer review.
+
 ## Research draft on all cuts and the worst additive gap
 
 2026-12-29 · [Full proofs in Chinese](all-cuts/paper.zh-CN.md) · [Reproduction guide](all-cuts/README.md) · [Finite checks](all-cuts/check.py) · [Prior work](all-cuts/paper.zh-CN.md#9-文献与结果归属)
@@ -10,7 +16,7 @@ For a given de Bruijn cycle, read one turn from the cut and repeat the first $`k
 
 **One cycle for all cuts and phases.** Put $`N=q^k`$ and $`b=\lceil N/k\rceil`$. For each $`k\ge3`$, suppose $`q\ge k+3`$ or $`q=k+2`$ with $`q`$ odd. The construction gives one cycle on which every cut works for every integer phase $`0\le e\le bk-N`$. In each unfolding the zero-based positions $`ik-1-e`$ for $`1\le i\le b`$ form a minimum full attractor. The alphabet conditions are sufficient and leave high orders over small alphabets open. Phase translation already gives all phases for the earlier order-four construction.
 
-**Worst cycle, best cut.** Let $`\gamma(T_s)`$ be the minimum full attractor size after cutting cycle $`C`$ at $`s`$. For $`D(q,k)=\max_C\min_s(\gamma(T_s)-b)`$, the draft proves $`D=\Theta_k(q^{k-1})`$ for fixed $`k\ge3`$ as $`q\to\infty`$. For fixed $`q\ge2`$, the lower bound $`D=\Omega_q(q^k/k^7)`$ gives $`D^{1/k}\to q`$ as $`k\to\infty`$. [Mantaci et al., Proposition 41](https://pages.di.unipi.it/rosone/Papers/MRRRS_TCS2021.pdf#page=25) already implies $`D/b\to0`$. The precise polynomial factor remains open.
+**Worst cycle, best cut.** Let $`\gamma(T_s)`$ be the minimum full attractor size after cutting cycle $`C`$ at $`s`$. For $`D(q,k)=\max_C\min_s(\gamma(T_s)-b)`$, the draft proves $`D=\Theta_k(q^{k-1})`$ for fixed $`k\ge3`$ as $`q\to\infty`$. For fixed $`q\ge2`$, the lower bound $`D=\Omega_q(q^k/k^7)`$ gives $`D^{1/k}\to q`$ as $`k\to\infty`$. [Mantaci et al., Proposition 41](https://pages.di.unipi.it/rosone/Papers/MRRRS_TCS2021.pdf#page=25) already implies $`D/b\to0`$. The [fixed-alphabet preprint](fixed-alphabet-gap/README.md) determines the order of this additive gap.
 
 Run `python -B all-cuts/check.py` for the finite examples. The general proofs are in the manuscript. This draft has no Lean formalization and has not been peer reviewed. To cite it, use the manuscript title, `alenlili/de-bruijn-all-orders-attractors`, and a permalink to `all-cuts/paper.zh-CN.md` at the commit you consulted.
 
