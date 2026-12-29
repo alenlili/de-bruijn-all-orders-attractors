@@ -2,6 +2,14 @@
 
 [中文论文](paper.zh-CN.md) · [English guide](README.md) · [English paper](paper.md) · [Lean 证明导读](lean/README.md) · [公开版本沿革](history/README.md)
 
+## 固定字母表上最坏循环的最佳切点
+
+[中文论文](fixed-alphabet-gap/paper.zh-CN.md) · [English paper](fixed-alphabet-gap/paper.md) · [复现说明](fixed-alphabet-gap/README.zh-CN.md) · [核验程序](fixed-alphabet-gap/verification/check.py)
+
+**研究预印稿 · v1 · 2026-12-29**　固定字母表大小 $`q\ge2`$，当 $`k\to\infty`$ 时，最坏的 $`k`$ 阶循环即使选到最佳切点，仍需在 $`\lceil q^k/k\rceil`$ 的基线上多标 $`\Theta_q(q^k/k^2)`$ 个位置。上界适用于每条循环的每个切点。对每个充分大的阶数，下界由同一条循环在所有切点上同时达到，只要求命中长度为 $`k-1`$ 和 $`k`$ 的词就足够。这一结果收紧了[全切点研究](all-cuts/README.md)的固定字母表估计。本文尚未经外部同行评议。
+
+## 前期研究 · 同时选择循环与切点
+
 **对任意字母表大小 $`q\ge1`$ 和阶数 $`k\ge1`$，可以选出一条 de Bruijn 循环和一个切点，让同一组 $`\lceil q^k/k\rceil`$ 个标记同时达到三种吸引子的最小基数。** 这组标记分别满足锐 $`k`$-吸引子、普通 $`k`$-吸引子和完整字符串吸引子的要求。由此肯定回答了 [Whittington 定理 29 之前的存在性问题](https://arxiv.org/pdf/2407.15599#page=17)。
 
 从切点读一圈 $`N=q^k`$ 个字母，再补读 $`k-1`$ 个。以**零基下标**标记 $`k-1,2k-1,\ldots<N+k-1`$，补尾也参与计数。每个长 $`k`$ 窗口只出现一次，一个位置至多命中 $`k`$ 个这样的窗口，因此网格的大小已达到下界。证明的关键是安排短词命中的出现。
