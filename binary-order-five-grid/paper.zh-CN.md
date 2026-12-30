@@ -11,7 +11,7 @@
 设 $`q,k\ge 2`$ 为整数，$`N=q^k`$，$`b=\lceil N/k\rceil`$，$`S=bk-N`$。在 $`q`$ 元 $`k`$ 阶 de Bruijn 循环 $`C`$ 上，每个长 $`k`$ 词恰有一个循环起点。对 $`s\in\mathbb Z_N`$，按零基下标取
 
 ```math
-T_s[i]=C[(s+i)\bmod N],\quad 0\le i<N+k-1,\qquad
+T_s[i]=C[(s+i)\bmod N],\quad 0\le i\lt N+k-1,\qquad
 G_e=\{ik-1-e:1\le i\le b\},\quad 0\le e\le S .
 ```
 

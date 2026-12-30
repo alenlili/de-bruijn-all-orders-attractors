@@ -11,7 +11,7 @@
 Let $`q,k\ge2`$ be integers and put $`N=q^k`$, $`b=\lceil N/k\rceil`$ and $`S=bk-N`$. Write $`\mathrm{DB}(q,k)`$ for the set of $`q`$-ary de Bruijn cycles of order $`k`$. Each such cycle $`C`$ is a cyclic word of length $`N`$ in which every word of length $`k`$ has exactly one cyclic start. For a cut $`s\in\mathbb Z_N`$, define the unfolding $`T_s`$ and the equally spaced grid $`G_e`$ by
 
 ```math
-T_s[i]=C[(s+i)\bmod N],\quad 0\le i<N+k-1,\qquad
+T_s[i]=C[(s+i)\bmod N],\quad 0\le i\lt N+k-1,\qquad
 G_e=\{ik-1-e:1\le i\le b\},\quad 0\le e\le S .
 ```
 
