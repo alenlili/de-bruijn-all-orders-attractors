@@ -36,7 +36,7 @@ We allow $`X=Y`$. Imposing the additional condition
 ```math
 \max\{|X|_u,|Y|_u\}\ge2\ \Longrightarrow\ |X|_u=|Y|_u
 \qquad (u\ne\varepsilon),
-\tag{1}
+\qquad\text{(1)}
 ```
 
 gives the corresponding quantities $`\Delta_k^{*}(\mathcal F)`$ and $`F_q^{*}(n,k)`$. Condition (1) matches every repeated factor of any length, including its multiplicity. For words of equal length it already implies equal factor complexity. At each length the total number of windows is fixed. After all occurrences of repeated factors are removed, each remaining window contributes a distinct factor.
@@ -46,7 +46,7 @@ gives the corresponding quantities $`\Delta_k^{*}(\mathcal F)`$ and $`F_q^{*}(n,
 ```math
 \boxed{\quad 2^{-28}\frac{n}{M}
 \ \le\ F_q^{*}(n,k)\ \le\ F_q(n,k)\ \le\ 6\frac{n}{M} .\quad}
-\tag{2}
+\qquad\text{(2)}
 ```
 
 Thus for each fixed $`q\ge2`$, when $`k=O(\log n)`$ the maximum gap is $`\Theta(n/\log n)`$, and when $`\log_q n\le k\lt n/2`$ it is $`\Theta(n/k)`$. The finite bounds (2) also allow $`q`$ to vary with $`n`$. Sections 2–5 give a self-contained proof.
@@ -56,7 +56,7 @@ Thus for each fixed $`q\ge2`$, when $`k=O(\log n)`$ the maximum gap is $`\Theta(
 ```math
 n\le 2k,\qquad n\le 5,\qquad
 (n,k)\in\{(7,3),(9,4),(13,6)\}.
-\tag{2a}
+\qquad\text{(2a)}
 ```
 
 For all remaining parameters, (2) holds. Section 8 gives the finite exclusions needed for $`n\lt14`$ and explains how to reproduce them.
@@ -78,7 +78,7 @@ Then
 ```math
 D(q,k)\le\Delta_k^{*}(\mathcal B_{q,k})
 =\Delta_k(\mathcal B_{q,k})\le D(q,k)+1.
-\tag{3}
+\qquad\text{(3)}
 ```
 
 For each fixed $`q\ge2`$, as $`k\to\infty`$, the maximum gap in (3) is $`\Theta_q(q^k/k^2)`$. The same order holds even if we prescribe the common first window in advance. Section 6 identifies the earlier theorems we use and explains how to pair the unfoldings. Section 7 extends the result to any $`n\ge L`$ with the prescribed complexity function $`p(j)=\min\{q^j,N,n-j+1\}`$.
@@ -102,7 +102,7 @@ In $`Y`$ also place marks wherever $`(t+1)\mid(i+1)`$ holds for the position $`i
 
 ```math
 |\gamma(X)-\gamma(Y)|\le \left\lfloor\frac{n}{\lceil k/2\rceil+1}\right\rfloor.
-\tag{4}
+\qquad\text{(4)}
 ```
 
 This argument uses only equality of the sets of factors of lengths at most $`k`$.
@@ -123,7 +123,7 @@ Suppose $`X\equiv_kY`$. When $`n\le k`$ the given counts include those of the en
 \mathbf{1}_{u\text{ is a prefix of }W}
 =|W|_u-\sum_{c\in\Sigma}|W|_{cu}
 \qquad (1\le|u|\lt k)
-\tag{5}
+\qquad\text{(5)}
 ```
 
 and its suffix analogue show that the two words have the same prefix and the same suffix of length $`k-1`$. If $`n\le2k-1`$, at most one position remains, and the letter counts determine it. Thus $`X=Y`$.
@@ -179,7 +179,7 @@ Here $`b`$ denotes only a zero-run length. For $`k=5`$ or $`k\ge7`$ we can take 
 ```math
 X=0^a1\,0^b1\,0^{b-1}1\,0^a1,\qquad
 Y=0^a1\,0^{b-1}1\,0^b1\,0^a1 .
-\tag{6}
+\qquad\text{(6)}
 ```
 
 **Windows of length $`k`$.** Neither word has an all-zero window of length $`k`$. Three occurrences of $`1`$ require at least $`(b-1)+a+3=k+1`$ positions. Classify windows containing two occurrences of $`1`$ by the number $`g`$ of zeros between them.
@@ -238,7 +238,7 @@ From $`0,\ldots,11`$ choose a set $`I`$ of starting positions subject to two req
 
 ```math
 I=\{0,2,3,5,6,8,9,11\}.
-\tag{7}
+\qquad\text{(7)}
 ```
 
 For $`V`$, if we chose only eight starts, we would have to omit one position from each of the following four pairs. Each pair gives the starts of a type occurring twice.
@@ -262,7 +262,7 @@ Write each label $`z`$ as a $`d`$-digit base-$`q`$ numeral $`x_1\cdots x_d`$, pa
 ```math
 A_z=0x_1\,0x_2\cdots 0x_d0,\qquad
 D_z(w)=A_z\,w\,0\,w\,A_z,\qquad C=1^r.
-\tag{8}
+\qquad\text{(8)}
 ```
 
 Call $`D_z(w)`$ a codeword. It has length $`s=4d+5`$, and the two occurrences of $`w`$ in the middle are the two copies of the template bit. Even for $`q\gt 2`$, every codeword begins and ends with zero and contains no `11`.
@@ -271,7 +271,7 @@ Each row-column pair $`(u,v)`$ gives one block. In this block take the template 
 
 ```math
 N_h=13h^2(s+r)+r .
-\tag{9}
+\qquad\text{(9)}
 ```
 
 If $`N_h\le n`$, append $`n-N_h`$ zeros. Template $`U`$ gives $`X`$ and template $`V`$ gives $`Y`$.
@@ -280,7 +280,7 @@ If $`N_h\le n`$, append $`n-N_h`$ zeros. Template $`U`$ gives $`X`$ and template
 
 ```math
 W[i]\, A_{z_i}\, C\, A_{z_{i+1}}\,W[i+1].
-\tag{10}
+\qquad\text{(10)}
 ```
 
 Every occurrence of $`1^r`$ in the entire word is exactly one full separator $`C`$. Thus each occurrence of (10) must align with a separator. The initial separator has no letters to its left. The label to the left of the final separator is a row label, so a match would require a column label on the right. The padding zeros cannot supply a nonzero column label. At a boundary between blocks both labels are row labels. Inside a block two consecutive labels are always a row label and a column label in some order. Their order determines the parity of the start and their values identify a unique block. Thus the occurrences of (10) are exactly the intervals of the same two-bit type in this block.
@@ -317,7 +317,7 @@ Project each mark in $`E_i`$ to the start $`i`$ and each mark between $`E_i`$ an
 
 ```math
 \gamma(Y)\ge9h^2.
-\tag{11}
+\qquad\text{(11)}
 ```
 
 ### 4.5. An upper bound for the smaller minimum
@@ -339,7 +339,7 @@ We conclude that
 ```math
 \gamma(X)\le8h^2+4hs+2h+1,\qquad
 F_q^{*}(n,k)\ge h^2-4hs-2h-1 \quad(n\ge N_h).
-\tag{12}
+\qquad\text{(12)}
 ```
 
 ## 5. From the number of blocks to arbitrary lengths
@@ -377,7 +377,7 @@ Since $`r=o(n)`$, $`(h+1)^2\sim h^2`$ and $`s=O(\log h)`$ in (12), we obtain
 
 ```math
 F_q^{*}(n,k)\ge(1-o(1))\frac{n}{26\log_q n+13k/3+260}.
-\tag{13}
+\qquad\text{(13)}
 ```
 
 In particular, when $`\log_q n=o(k)`$, $`k\to\infty`$ and $`k=o(n)`$, we have $`\liminf kF_q^{*}(n,k)/n\ge3/13`$.
@@ -402,7 +402,7 @@ Projecting the linear marks onto the circle still hits all cyclic factors of len
 \min_s\gamma(T_s(C))=\gamma_c(C),\qquad
 \gamma_c(C)\le\gamma(T_s(C))\le\gamma_c(C)+1,\qquad
 \max_C\gamma_c(C)=b+D .
-\tag{14}
+\qquad\text{(14)}
 ```
 
 ### 6.2. The boundary word determines the equivalence class
@@ -419,7 +419,7 @@ Let $`v=T[0,k-1)=T[N,L)`$ be the boundary word. For $`u\in\Sigma^j`$ and $`1\le 
 
 ```math
 |T|_u=q^{k-j}+|v|_u.
-\tag{15}
+\qquad\text{(15)}
 ```
 
 Count the contribution of the first $`N`$ starts by the right extensions of $`u`$ to length $`k`$. All remaining occurrences lie entirely in the copied tail. At $`j=k-1`$ only one word has an extra occurrence beyond the usual $`q`$. That word is $`v`$. Thus two unfoldings are $`k`$-Abelian equivalent if and only if they have the same boundary word. This is the explicit counting form of the [prefix and suffix criterion, Lemma 2.3](https://arxiv.org/pdf/1301.5104#page=4) for unfoldings. Since all windows of length $`k`$ or greater are unique, equivalent unfoldings also satisfy (1).
@@ -460,7 +460,7 @@ Here $`P(j)`$ is constant from length $`k`$ through length $`k+t`$, with value $
 
 ```math
 D\le\Delta_k^{*}(\mathcal P)\le\Delta_k(\mathcal P)\le D+3.
-\tag{16}
+\qquad\text{(16)}
 ```
 
 When $`t\ge1`$ the two conditions $`p_W(k)=p_W(k+1)=N`$ characterize membership in $`\mathcal P`$. This characterization follows from the known shape of the complexity function of a finite word. Section 7.2 also proves the property of window positions needed for (16). For every $`t`$ we have $`\Delta_{k+1}(\mathcal P)=0`$.
@@ -500,7 +500,7 @@ Thus after $`v_i`$, every previously unused transition must lead to a new vertex
 
 ```math
 e=i+t,\qquad v_z=v_{z-d}\quad(i\le z\lt e).
-\tag{17}
+\qquad\text{(17)}
 ```
 
 We allow $`e=m`$.

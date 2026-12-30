@@ -36,7 +36,7 @@ F_q(n,k)=\Delta_k(\Sigma^n).
 ```math
 \max\{|X|_u,|Y|_u\}\ge2\ \Longrightarrow\ |X|_u=|Y|_u
 \qquad (u\ne\varepsilon),
-\tag{1}
+\qquad\text{(1)}
 ```
 
 就得到相应的 $`\Delta_k^{*}(\mathcal F)`$ 与 $`F_q^{*}(n,k)`$。式 (1) 逐词匹配任意长度上所有重复因子。已知长度相等时，它还自动给出相同的因子复杂度，因为每个长度的窗口总数固定，扣除重复因子的全部出现，余下的窗口各自贡献一种词。
@@ -46,7 +46,7 @@ F_q(n,k)=\Delta_k(\Sigma^n).
 ```math
 \boxed{\quad 2^{-28}\frac{n}{M}
 \ \le\ F_q^{*}(n,k)\ \le\ F_q(n,k)\ \le\ 6\frac{n}{M} .\quad}
-\tag{2}
+\qquad\text{(2)}
 ```
 
 因此对每个固定的 $`q\ge2`$，在 $`k=O(\log n)`$ 时极差为 $`\Theta(n/\log n)`$，在 $`\log_q n\le k\lt n/2`$ 时为 $`\Theta(n/k)`$。有限界 (2) 也允许 $`q`$ 随 $`n`$ 变化。第 2 至 5 节给出自足证明。
@@ -56,7 +56,7 @@ F_q(n,k)=\Delta_k(\Sigma^n).
 ```math
 n\le 2k,\qquad n\le 5,\qquad
 (n,k)\in\{(7,3),(9,4),(13,6)\}.
-\tag{2a}
+\qquad\text{(2a)}
 ```
 
 在其余参数上，式 (2) 均成立。第 8 节给出 $`n\lt14`$ 所需的有限排除与复算方法。
@@ -78,7 +78,7 @@ D(q,k)=\max_C\min_s\bigl(\gamma(T_s(C))-b\bigr).
 ```math
 D(q,k)\le\Delta_k^{*}(\mathcal B_{q,k})
 =\Delta_k(\mathcal B_{q,k})\le D(q,k)+1.
-\tag{3}
+\qquad\text{(3)}
 ```
 
 对每个固定 $`q\ge2`$，当 $`k\to\infty`$，式 (3) 中的极差为 $`\Theta_q(q^k/k^2)`$。即使预先指定共同首窗，量级也相同。第 6 节区分所用的已有定理和本题的配对步骤。第 7 节把结论推广到任意 $`n\ge L`$ 上的指定曲线 $`p(j)=\min\{q^j,N,n-j+1\}`$。
@@ -102,7 +102,7 @@ F_q(L,k)=\Theta_q(q^k/k),\qquad
 
 ```math
 |\gamma(X)-\gamma(Y)|\le \left\lfloor\frac{n}{\lceil k/2\rceil+1}\right\rfloor.
-\tag{4}
+\qquad\text{(4)}
 ```
 
 此证明只用了长度至多 $`k`$ 的因子集合相等。
@@ -123,7 +123,7 @@ F_q(L,k)=\Theta_q(q^k/k),\qquad
 \mathbf{1}_{u\text{ 是 }W\text{ 的前缀}}
 =|W|_u-\sum_{c\in\Sigma}|W|_{cu}
 \qquad (1\le|u|\lt k)
-\tag{5}
+\qquad\text{(5)}
 ```
 
 及其后缀形式可知，长 $`k-1`$ 的首尾分别相同。若 $`n\le2k-1`$，余下至多一位，由字母计数确定。因此 $`X=Y`$。
@@ -179,7 +179,7 @@ X=0^k1\,0^{k-1}1^d,\qquad Y=0^{k-1}1\,0^k1^d .
 ```math
 X=0^a1\,0^b1\,0^{b-1}1\,0^a1,\qquad
 Y=0^a1\,0^{b-1}1\,0^b1\,0^a1 .
-\tag{6}
+\qquad\text{(6)}
 ```
 
 **长 $`k`$ 窗口。** 两词都没有长 $`k`$ 的纯零窗口，容纳三个 $`1`$ 至少需 $`(b-1)+a+3=k+1`$ 位。窗口若含两个 $`1`$，按两者间的零数 $`g`$ 分类。
@@ -238,7 +238,7 @@ V = 0010111101100
 
 ```math
 I=\{0,2,3,5,6,8,9,11\}.
-\tag{7}
+\qquad\text{(7)}
 ```
 
 对 $`V`$，若只选八个，四个未选位置须从下列四组中各取一个，这些组正是出现两次的类型的起点对。
@@ -262,7 +262,7 @@ d=\lceil\log_q(2h)\rceil,\qquad r=\max\{3,\lceil k/3\rceil\}.
 ```math
 A_z=0x_1\,0x_2\cdots 0x_d0,\qquad
 D_z(w)=A_z\,w\,0\,w\,A_z,\qquad C=1^r.
-\tag{8}
+\qquad\text{(8)}
 ```
 
 称 $`D_z(w)`$ 为码字，长 $`s=4d+5`$，中部的两个 $`w`$ 是该模板位的两个副本。即使 $`q\gt 2`$，每个码字依然以零开始和结束，且不含 `11`。
@@ -271,7 +271,7 @@ D_z(w)=A_z\,w\,0\,w\,A_z,\qquad C=1^r.
 
 ```math
 N_h=13h^2(s+r)+r .
-\tag{9}
+\qquad\text{(9)}
 ```
 
 若 $`N_h\le n`$，末尾再补 $`n-N_h`$ 个零。以 $`U`$ 为模板得到 $`X`$，以 $`V`$ 为模板得到 $`Y`$。
@@ -280,7 +280,7 @@ N_h=13h^2(s+r)+r .
 
 ```math
 W[i]\, A_{z_i}\, C\, A_{z_{i+1}}\,W[i+1].
-\tag{10}
+\qquad\text{(10)}
 ```
 
 全串中每个 $`1^r`$ 都恰是一份完整的分隔段 $`C`$。因此式 (10) 的每次出现必须对齐一个分隔段。首段左侧没有字母。末段左侧的标签是行标签，若要匹配，则右侧应有一个列标签，但补零无法给出非零的列标签。跨块接缝两侧都是行标签。块内相邻两个标签恰为一行一列，其次序确定起点奇偶，数值确定唯一的块。故式 (10) 的全部出现恰好是这个块中同一两位类型的区间。
@@ -317,7 +317,7 @@ j\ge3(s+r)-1\gt k .
 
 ```math
 \gamma(Y)\ge9h^2.
-\tag{11}
+\qquad\text{(11)}
 ```
 
 ### 4.5. 低值词的上界
@@ -339,7 +339,7 @@ j\ge3(s+r)-1\gt k .
 ```math
 \gamma(X)\le8h^2+4hs+2h+1,\qquad
 F_q^{*}(n,k)\ge h^2-4hs-2h-1 \quad(n\ge N_h).
-\tag{12}
+\qquad\text{(12)}
 ```
 
 ## 5. 从区块数到任意长度
@@ -377,7 +377,7 @@ n\lt N_{h+1}\le13(h+1)^2(2\log_q n+k/3+20)+r .
 
 ```math
 F_q^{*}(n,k)\ge(1-o(1))\frac{n}{26\log_q n+13k/3+260}.
-\tag{13}
+\qquad\text{(13)}
 ```
 
 特别地，当 $`\log_q n=o(k)`$、$`k\to\infty`$ 且 $`k=o(n)`$ 时，$`\liminf kF_q^{*}(n,k)/n\ge3/13`$。
@@ -402,7 +402,7 @@ F_q^{*}(n,k)\ge(1-o(1))\frac{n}{26\log_q n+13k/3+260}.
 \min_s\gamma(T_s(C))=\gamma_c(C),\qquad
 \gamma_c(C)\le\gamma(T_s(C))\le\gamma_c(C)+1,\qquad
 \max_C\gamma_c(C)=b+D .
-\tag{14}
+\qquad\text{(14)}
 ```
 
 ### 6.2. 边界词确定等价类
@@ -419,7 +419,7 @@ p_T(j)=\min\{q^j,L-j+1\}\qquad(1\le j\le L).
 
 ```math
 |T|_u=q^{k-j}+|v|_u.
-\tag{15}
+\qquad\text{(15)}
 ```
 
 前 $`N`$ 个起点的贡献可按 $`u`$ 的长 $`k`$ 右延长计数，余下出现完全落在补尾。取 $`j=k-1`$ 时，恰有一个词比 $`q`$ 次多一次，这个词就是 $`v`$。两个展开 $`k`$-Abelian 等价当且仅当边界词相同。这也是[前后缀判据，引理 2.3](https://arxiv.org/pdf/1301.5104#page=4)在展开上的具体计数形式。由于长 $`k`$ 及以上的窗口唯一，等价时式 (1) 也成立。
@@ -460,7 +460,7 @@ P(j)=\min\{q^j,N,n-j+1\},\qquad
 
 ```math
 D\le\Delta_k^{*}(\mathcal P)\le\Delta_k(\mathcal P)\le D+3.
-\tag{16}
+\qquad\text{(16)}
 ```
 
 当 $`t\ge1`$ 时，两个条件 $`p_W(k)=p_W(k+1)=N`$ 就能刻画 $`\mathcal P`$。这一曲线刻画可由有限词复杂度的已知形状推出，第 7.2 节另证式 (16) 所需的窗口位置性质。不论 $`t`$ 取何值，都有 $`\Delta_{k+1}(\mathcal P)=0`$。
@@ -500,7 +500,7 @@ p_W(j)=n-j+1-\max(0,k+t-j)=\min\{N,n-j+1\}.
 
 ```math
 e=i+t,\qquad v_z=v_{z-d}\quad(i\le z\lt e).
-\tag{17}
+\qquad\text{(17)}
 ```
 
 允许 $`e=m`$。
