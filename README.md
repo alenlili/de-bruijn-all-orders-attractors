@@ -2,6 +2,12 @@
 
 [Paper](paper.md) · [中文导读](README.zh-CN.md) · [中文论文](paper.zh-CN.md) · [Lean proof map](lean/README.md) · [Public history](history/README.md)
 
+## Binary order five · A counterexample for grids at all cuts and phases
+
+[English paper](binary-order-five-grid/paper.md) · [中文论文](binary-order-five-grid/paper.zh-CN.md) · [Reproduction guide](binary-order-five-grid/README.md) · [Certificate](binary-order-five-grid/verification/witnesses.tsv)
+
+**Preprint v1 · 2026-12-30.** Every binary de Bruijn cycle of order five has a cut at which the phase-zero grid misses a nonempty factor. The exhaustive proof finds a four-letter witness in 2,032 rotation classes and a three-letter witness in the remaining 16. Thus the assertion that every alphabet size and order admit a single cycle for all cuts and all legal phases is false. This preprint has not undergone external peer review.
+
 ## Fixed alphabet, worst cycle and best cut
 
 [English paper](fixed-alphabet-gap/paper.md) · [中文论文](fixed-alphabet-gap/paper.zh-CN.md) · [Reproduction guide](fixed-alphabet-gap/README.md) · [Finite checks](fixed-alphabet-gap/verification/check.py)
@@ -14,7 +20,7 @@
 
 For a given de Bruijn cycle, read one turn from the cut and repeat the first $`k-1`$ letters. The best cut attains the circular minimum. Any other cut costs at most one extra mark. A cut $`s`$ attains it exactly when some minimum circular attractor has at least two marks in the cyclic interval $`[s-1,s+k-1]`$.
 
-**One cycle for all cuts and phases.** Put $`N=q^k`$ and $`b=\lceil N/k\rceil`$. For each $`k\ge3`$, suppose $`q\ge k+3`$ or $`q=k+2`$ with $`q`$ odd. The construction gives one cycle on which every cut works for every integer phase $`0\le e\le bk-N`$. In each unfolding the zero-based positions $`ik-1-e`$ for $`1\le i\le b`$ form a minimum full attractor. The alphabet conditions are sufficient and leave high orders over small alphabets open. Phase translation already gives all phases for the earlier order-four construction.
+**One cycle for all cuts and phases.** Put $`N=q^k`$ and $`b=\lceil N/k\rceil`$. For each $`k\ge3`$, suppose $`q\ge k+3`$ or $`q=k+2`$ with $`q`$ odd. The construction gives one cycle on which every cut works for every integer phase $`0\le e\le bk-N`$. In each unfolding the zero-based positions $`ik-1-e`$ for $`1\le i\le b`$ form a minimum full attractor. These alphabet conditions are sufficient. Phase translation already gives all phases for the earlier order-four construction.
 
 **Worst cycle, best cut.** Let $`\gamma(T_s)`$ be the minimum full attractor size after cutting cycle $`C`$ at $`s`$. For $`D(q,k)=\max_C\min_s(\gamma(T_s)-b)`$, the draft proves $`D=\Theta_k(q^{k-1})`$ for fixed $`k\ge3`$ as $`q\to\infty`$. For fixed $`q\ge2`$, the lower bound $`D=\Omega_q(q^k/k^7)`$ gives $`D^{1/k}\to q`$ as $`k\to\infty`$. [Mantaci et al., Proposition 41](https://pages.di.unipi.it/rosone/Papers/MRRRS_TCS2021.pdf#page=25) already implies $`D/b\to0`$. The [fixed-alphabet preprint](fixed-alphabet-gap/README.md) determines the order of this additive gap.
 

@@ -2,6 +2,12 @@
 
 [中文论文](paper.zh-CN.md) · [English guide](README.md) · [English paper](paper.md) · [Lean 证明导读](lean/README.md) · [公开版本沿革](history/README.md)
 
+## 二元五阶 · 全切点、全相位等距网格的反例
+
+[中文论文](binary-order-five-grid/paper.zh-CN.md) · [English paper](binary-order-five-grid/paper.md) · [复现说明](binary-order-five-grid/README.md#中文导读) · [逐类证书](binary-order-five-grid/verification/witnesses.tsv)
+
+**研究预印稿 · v1 · 2026-12-30**　每一条二元五阶 de Bruijn 循环都有一个切点，使相位零的网格漏掉非空因子。完备枚举在 2,032 个旋转类中找到四字漏词，在其余 16 类中找到三字漏词。因此，“每对参数都能选出一条对所有切点和所有合法相位均有效的循环”这一命题为假。本文尚未经外部同行评议。
+
 ## 固定字母表上最坏循环的最佳切点
 
 [中文论文](fixed-alphabet-gap/paper.zh-CN.md) · [English paper](fixed-alphabet-gap/paper.md) · [复现说明](fixed-alphabet-gap/README.zh-CN.md) · [核验程序](fixed-alphabet-gap/verification/check.py)
