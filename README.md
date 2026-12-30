@@ -2,6 +2,12 @@
 
 [Paper](paper.md) · [中文导读](README.zh-CN.md) · [中文论文](paper.zh-CN.md) · [Lean proof map](lean/README.md) · [Public history](history/README.md)
 
+## Local concentration and stability in near-worst de Bruijn cycles
+
+[English paper](extremal-stability/paper.md) · [中文论文](extremal-stability/paper.zh-CN.md) · [Reproduction guide](extremal-stability/README.md) · [Finite check](extremal-stability/verification/README.md)
+
+**Preprint v1 · 2026-12-30.** Fix an alphabet of size $`q\ge2`$ and a constant $`c\gt 0`$, and write $`N=q^k`$. Consider any de Bruijn cycle of sufficiently large order $`k`$ whose minimum circular attractor needs at least $`\lceil N/k\rceil+cN/k^2`$ marks. Then for some bounded positive integer $`d`$, there are $`\Omega_{q,c}(N/k)`$ distinct words of length $`k-d`$ whose starts cluster on short arcs. Each word has all $`q^d`$ starts on its own arc of length $`O_{q,c}(k)`$, and the arcs can be chosen disjoint. This preprint has not undergone external peer review.
+
 ## Equal factor complexity and short-word counts
 
 [English paper](factor-profile-separation/paper.md) · [中文论文](factor-profile-separation/paper.zh-CN.md) · [Reproduction guide](factor-profile-separation/README.md) · [Finite checks](factor-profile-separation/verification/README.md)
