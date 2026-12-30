@@ -2,6 +2,12 @@
 
 [中文论文](paper.zh-CN.md) · [English guide](README.md) · [English paper](paper.md) · [Lean 证明导读](lean/README.md) · [公开版本沿革](history/README.md)
 
+## 因子复杂度与短词频率相同时的最小吸引子差距
+
+[中文论文](factor-profile-separation/paper.zh-CN.md) · [English paper](factor-profile-separation/paper.md) · [复现说明](factor-profile-separation/README.md#中文导读) · [有限核验](factor-profile-separation/verification/README.md)
+
+**研究预印稿 · v1 · 2026-12-30**　两个词在每个长度上的不同因子数相同，每个长度至多 $`k`$ 的具体词在两边出现的次数也相同，最小完整吸引子仍可能需要不同数量的标记。对长度 $`n\ge14`$、可用字母数 $`q\ge2`$，最大绝对差在 $`n\le2k`$ 时为零，其余情形为 $`\Theta(n/\max\{k,\log_q n\})`$。限定在 $`k`$ 阶 de Bruijn 展开中，固定 $`q`$ 令 $`k\to\infty`$，极差为 $`\Theta_q(q^k/k^2)`$。本文尚未经外部同行评议。
+
 ## 二元五阶 · 全切点、全相位等距网格的反例
 
 [中文论文](binary-order-five-grid/paper.zh-CN.md) · [English paper](binary-order-five-grid/paper.md) · [复现说明](binary-order-five-grid/README.md#中文导读) · [逐类证书](binary-order-five-grid/verification/witnesses.tsv)

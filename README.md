@@ -2,6 +2,12 @@
 
 [Paper](paper.md) · [中文导读](README.zh-CN.md) · [中文论文](paper.zh-CN.md) · [Lean proof map](lean/README.md) · [Public history](history/README.md)
 
+## Equal factor complexity and short-word counts
+
+[English paper](factor-profile-separation/paper.md) · [中文论文](factor-profile-separation/paper.zh-CN.md) · [Reproduction guide](factor-profile-separation/README.md) · [Finite checks](factor-profile-separation/verification/README.md)
+
+**Preprint v1 · 2026-12-30.** Two words can have the same number of distinct factors at every length and the same occurrence count for each word of length at most $`k`$, yet require different numbers of marks. For length $`n\ge14`$ and $`q\ge2`$ available letters, the maximum absolute difference in minimum string attractor size is zero for $`n\le2k`$ and $`\Theta(n/\max\{k,\log_q n\})`$ otherwise. Among de Bruijn unfoldings of order $`k`$, the gap is $`\Theta_q(q^k/k^2)`$ for fixed $`q`$ as $`k\to\infty`$. This preprint has not undergone external peer review.
+
 ## Binary order five · A counterexample for grids at all cuts and phases
 
 [English paper](binary-order-five-grid/paper.md) · [中文论文](binary-order-five-grid/paper.zh-CN.md) · [Reproduction guide](binary-order-five-grid/README.md) · [Certificate](binary-order-five-grid/verification/witnesses.tsv)
