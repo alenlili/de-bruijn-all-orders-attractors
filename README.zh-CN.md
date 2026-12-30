@@ -2,6 +2,12 @@
 
 [中文论文](paper.zh-CN.md) · [English guide](README.md) · [English paper](paper.md) · [Lean 证明导读](lean/README.md) · [公开版本沿革](history/README.md)
 
+## 近最坏 de Bruijn 循环的局部集中与稳定性
+
+[中文论文](extremal-stability/paper.zh-CN.md) · [English paper](extremal-stability/paper.md) · [复现说明](extremal-stability/README.md#中文导读) · [有限核验](extremal-stability/verification/README.md)
+
+**研究预印稿 · v1 · 2026-12-30**　固定字母表大小 $`q\ge2`$ 和常数 $`c\gt 0`$，记 $`N=q^k`$。对充分大的 $`k`$，若一条 $`k`$ 阶 de Bruijn 循环的最小圆周吸引子至少需要 $`\lceil N/k\rceil+cN/k^2`$ 个标记，则存在一个有界正整数 $`d`$，使 $`\Omega_{q,c}(N/k)`$ 个不同的长 $`k-d`$ 词各自的全部 $`q^d`$ 个起点集中在长 $`O_{q,c}(k)`$ 的弧内。各词对应的弧可取为两两不交。本文尚未经外部同行评议。
+
 ## 因子复杂度与短词频率相同时的最小吸引子差距
 
 [中文论文](factor-profile-separation/paper.zh-CN.md) · [English paper](factor-profile-separation/paper.md) · [复现说明](factor-profile-separation/README.md#中文导读) · [有限核验](factor-profile-separation/verification/README.md)
