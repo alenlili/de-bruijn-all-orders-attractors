@@ -309,8 +309,8 @@ For each vertex $`x`$, temporarily disregard whether its part leaves the process
 Uniformly over parts $`V`$ and vertices $`v`$, we have
 
 ```math
- \operatorname{Var}\sum_{x\in V} T_x=o(k^2),\qquad
- \operatorname{Var}\sum_{x\in N_\Gamma(v)}S_x=o(k^2). \qquad\text{(13)}
+ \mathrm{Var}\sum_{x\in V} T_x=o(k^2),\qquad
+ \mathrm{Var}\sum_{x\in N_\Gamma(v)}S_x=o(k^2). \qquad\text{(13)}
 ```
 
 Here $`\Gamma`$ denotes the remaining graph for this round. To see these bounds, regard the outcome of the trial in each part as either inactivity or the nomination of a particular vertex. An indicator takes the value one if the outcomes in all parts avoid the corresponding forbidden sets and the vertex passes its coin test. For two distinct vertices the covariance is at most the sum, over parts, of the probabilities of outcomes forbidden by both vertices. Indeed, in each part the probability of avoiding both forbidden sets is at most the product of the individual avoidance probabilities plus the probability of an outcome forbidden by both. Replace the factors in the product one at a time. The independent coins only multiply the difference by a factor at most one.
@@ -473,10 +473,10 @@ Substituting $`|P'|\le3N/k`$ and interchanging the cycles gives (17). The choice
 
 ### 7.2. Cycles close to the true worst case can be far apart
 
-Write $`\operatorname{succ}_C(w)`$ for the successor of the length-$`k`$ edge $`w`$ in the cycle. Define
+Write $`\mathrm{succ}_C(w)`$ for the successor of the length-$`k`$ edge $`w`$ in the cycle. Define
 
 ```math
- d_s(C,C')=\#\{w\in\Sigma^k:\operatorname{succ}_C(w)\ne\operatorname{succ}_{C'}(w)\}.
+ d_s(C,C')=\#\{w\in\Sigma^k:\mathrm{succ}_C(w)\ne\mathrm{succ}_{C'}(w)\}.
 ```
 
 This is the Hamming distance between successor permutations and is invariant under rotation of the cycles. If exactly $`s\gt 0`$ edges have different successors, cutting after these edges gives at most $`s`$ common paths preserving all edges. After transferring marks, it suffices to add a mark at the end of each path. Thus $`|\gamma_c(C)-\gamma_c(C')|\le d_s(C,C')`$, which also holds for identical cycles. Bound (17) also allows many successors to change within a few segments.

@@ -309,8 +309,8 @@ h(B)=\min\left(\{2P\}\ \cup
 对任一部 $`V`$ 及任一点 $`v`$，有一致估计
 
 ```math
- \operatorname{Var}\sum_{x\in V} T_x=o(k^2),\qquad
- \operatorname{Var}\sum_{x\in N_\Gamma(v)}S_x=o(k^2). \qquad\text{(13)}
+ \mathrm{Var}\sum_{x\in V} T_x=o(k^2),\qquad
+ \mathrm{Var}\sum_{x\in N_\Gamma(v)}S_x=o(k^2). \qquad\text{(13)}
 ```
 
 这里 $`\Gamma`$ 表示本轮余图。详证如下。每部的一次试验结果是未激活或某点被提名。一个指标为一要求逐部避开相应的禁止结果，再通过自己的硬币。对两个不同点，协方差的上界可取为各部中两者共同禁止的结果概率之和。事实上单部共同避开的概率与两边避开概率乘积之差至多为共同禁止的概率，逐因子替换即可，硬币只会乘上不超过一的系数。
@@ -473,10 +473,10 @@ $`\sum_y |N_\Gamma(y)\cap V|^2\le D_0 |V|B_i k=o(k^3)`$。
 
 ### 7.2. 逼近真实最坏值的循环可以彼此远离
 
-记 $`\operatorname{succ}_C(w)`$ 为长 $`k`$ 边 $`w`$ 在循环上的后继。定义
+记 $`\mathrm{succ}_C(w)`$ 为长 $`k`$ 边 $`w`$ 在循环上的后继。定义
 
 ```math
- d_s(C,C')=\#\{w\in\Sigma^k:\operatorname{succ}_C(w)\ne\operatorname{succ}_{C'}(w)\}.
+ d_s(C,C')=\#\{w\in\Sigma^k:\mathrm{succ}_C(w)\ne\mathrm{succ}_{C'}(w)\}.
 ```
 
 它是后继排列的汉明距离，自动忽略循环的旋转。若只有 $`s\gt 0`$ 条边的后继不同，在这些边后切开得到至多 $`s`$ 条公共路径，保留全部边。转移标记后每条路径只需补一个末位标。于是 $`|\gamma_c(C)-\gamma_c(C')|\le d_s(C,C')`$，相同循环时也成立。式 (17) 还允许在少数区段内改变大量后继。
